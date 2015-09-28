@@ -1,3 +1,7 @@
+# Accent Detection: Prior Work
+
+1. http://research.microsoft.com/pubs/77909/icassp08c.pdf
+
 # Math
 
 ## Probability
