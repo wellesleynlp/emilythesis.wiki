@@ -2,6 +2,10 @@
 
 1. http://research.microsoft.com/pubs/77909/icassp08c.pdf
 
+# Popular Articles
+
+1. Accent tagging YouTube meme: https://schwafire.atavist.com/accent_tag_nation
+
 # Math
 
 ## Probability
