@@ -1,0 +1,25 @@
+# Accent Detection: Untranscribed
+
+1. Chouieter, Zweig, and Nguyen, 2008. ICASSP. http://research.microsoft.com/pubs/77909/icassp08c.pdf. GMMs on average PLPs.
+
+1. Machanavajhala, 2013. MS Thesis from Utah. http://content.lib.utah.edu/utils/getfile/collection/etd3/id/2617/filename/2613.pdf. 
+
+1. Chen et al, 2010. ICASSP. https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/2010_03_19_Chen_ICASSP10_FP.pdf. Bootstrap transcriptions from a phone recognizer trained on a standard accent.
+
+1. Lei and Hansen, 2010. TASLP. http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=5428854&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D5428854. Find the most discriminative GMM mixtures.
+
+1. Omar and Pelecanos, 2010. ICASSP. http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202010/pdfs/0004398.pdf
+
+1. Lopez-Moreno et al, 2014. ICASSP. http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202014/papers/p5374-lopez_moreno.pdf
+
+# Accent Detection: Transcribed
+
+## Data-Driven
+
+1. Arslan and Hansen, 1996. TASLP. http://www.sciencedirect.com/science/article/pii/0167639396000246. HMMs for isolated word and phones for each accent.
+
+## Linguistically Inspired.
+
+1. Chen et al, 2013. TASLP. http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6642105&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6642105
+
+1. Sangwan and Hansen. 2012. Speech Communication. http://www.sciencedirect.com/science/article/pii/S0167639311000872
