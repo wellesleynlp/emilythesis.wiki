@@ -1,3 +1,2 @@
-# Speech
-
 1. I've been installing a bunch of tools on tempest. Add `/home/sravana/nlpbin/bin` to your PATH. So far, we have HTK and SoX.
+1. Code/scripts for converting to PLPs and extracting them is in `/home/sravana/code/faeprocess`
