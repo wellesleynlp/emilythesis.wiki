@@ -2,6 +2,8 @@
 
 1. Chouieter, Zweig, and Nguyen, 2008. ICASSP. http://research.microsoft.com/pubs/77909/icassp08c.pdf. GMMs on average PLPs.
 
+1. Reynolds and Rose, 1995. TASLP. http://www.ece.mcgill.ca/~rrose1/papers/reynolds_rose_sap95.pdf. Speaker recognition, but same general idea.
+
 1. Machanavajhala, 2013. MS Thesis from Utah. http://content.lib.utah.edu/utils/getfile/collection/etd3/id/2617/filename/2613.pdf. 
 
 1. Chen et al, 2010. ICASSP. https://www.ll.mit.edu/mission/cybersec/publications/publication-files/full_papers/2010_03_19_Chen_ICASSP10_FP.pdf. Bootstrap transcriptions from a phone recognizer trained on a standard accent.
