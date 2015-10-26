@@ -6,7 +6,11 @@ The CSLU Foreign Accented English dataset is located in
 
 on tempest. See the `index.html` file for details (note that some of the folders are intentionally empty).
 
-PLP+delta+deltadelta+deltadeltadelta features are extracted in HTK binary format into the `plp` directory, and parsed into text format in `npytxt`
+PLP+delta+deltadelta+deltadeltadelta features are extracted in HTK binary format into the `plp` directory, and parsed into text format readable by `numpy.loadtxt` in `plptxt` (note name change from `npytxt`).
+
+Since the text format files are too large, I've also saved them in .npz (numpy compressed format), readable by `numpy.load` in the `npz` directory. Compression is about 20%. 
+
+`numpy.load('AR.npz')`, for example, will return a dictionary mapping the filenames in the `AR` directory to their numpy arrays.
 
 ## Transcriptions
 
