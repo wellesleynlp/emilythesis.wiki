@@ -2,7 +2,7 @@
 
 1. Chouieter, Zweig, and Nguyen, 2008. ICASSP. http://research.microsoft.com/pubs/77909/icassp08c.pdf. GMMs on average PLPs.
 
-1. Reynolds and Rose, 1995. TASLP. http://www.ece.mcgill.ca/~rrose1/papers/reynolds_rose_sap95.pdf. Speaker recognition, but same general idea.
+1. Reynolds and Rose, 1995. TASLP. http://www.ece.mcgill.ca/~rrose1/papers/reynolds_rose_sap95.pdf. Speaker recognition, but same general idea. Nice explanations.
 
 1. Machanavajhala, 2013. MS Thesis from Utah. http://content.lib.utah.edu/utils/getfile/collection/etd3/id/2617/filename/2613.pdf. 
 
