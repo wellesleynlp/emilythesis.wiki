@@ -12,6 +12,8 @@ Since the text format files are too large, I've also saved them in .npz (numpy c
 
 `numpy.load('AR.npz')`, for example, will return a dictionary mapping the filenames in the `AR` directory to their numpy arrays.
 
+Gender information for each language is in the `gender` directory.
+
 ## Transcriptions
 
 An undergraduate student at Swarthmore apparently crowdsourced transcriptions for part of the corpus for this thesis! See http://www.swarthmore.edu/sites/default/files/assets/documents/linguistics/2009_AkasakaRyo.pdf
