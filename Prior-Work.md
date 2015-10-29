@@ -14,6 +14,9 @@
 
 1. Lopez-Moreno et al, 2014. ICASSP. http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202014/papers/p5374-lopez_moreno.pdf
 
+1. Sangwan and Hansen, 2012. Speech Communication.
+http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Mandarin accented English. Potentially useful if we want to go into analyzing phonological features.
+
 # Accent Detection: Transcribed
 
 ## Data-Driven
