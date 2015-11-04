@@ -10,7 +10,7 @@ _from miniClassifier.py_
 - Full: 0.367693739161
 - Spherical: 0.417470624915
 
-## Multiple gaussians, all frames used (independently) // 3 _distinct_ languages: ['AR', 'MA', 'HI']
+## Multiple gaussians, all frames used (independently) // 3 _distinct_ languages: [AR, MA, HI]
 
 ### 1 gaussian
 
