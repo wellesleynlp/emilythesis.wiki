@@ -1,15 +1,16 @@
 # GMMs + 52 PLPs
 
-All results with Stratified K-Fold (non-randomized), average over 4 folds. 3 Languages: ['AR', 'MA', 'HI']
+All results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
-## Single gaussian, averaged over all time frames (from miniClassifier.py)
+## Single gaussian, averaged over all time frames // 3 _distinct_ languages: [AR, MA, HI]
+_from miniClassifier.py_
 
-- Tied: 0.466154835441
+- **Tied**: 0.466154835441
 - Diagonal: 0.417112083244
 - Full: 0.367693739161
 - Spherical: 0.417470624915
 
-## Multiple gaussians, all frames used (independently)
+## Multiple gaussians, all frames used (independently) // 3 Languages: ['AR', 'MA', 'HI']
 
 ### 1 gaussian
 
@@ -34,49 +35,16 @@ All results with Stratified K-Fold (non-randomized), average over 4 folds. 3 Lan
 
 ### 8 gaussians
 
-- Tied: 0.497260970648
+- Tied: 0.497260970648 (31 min)
 - Diagonal:
-- **Full**: 0.512089508864
+- **Full**: 0.512089508864 (45 min)
 - Spherical:
 
-### 16 gaussians
+### 16 gaussians _INCOMPLETE_
 
 - Tied:
 - Diagonal:
 - Full:
 - Spherical:
 
-### 32 gaussians
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
-
-### 64 gaussians
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
-
-### 128 gaussians
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
-
-### 256 gaussians
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
-
-### 512 gaussians
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
+## Multiple gaussians // 3 _similar_ languages: [MY, IN, VI]
