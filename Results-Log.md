@@ -2,12 +2,12 @@
 
 All results with Stratified K-Fold (non-randomized), average over 4 folds. 3 Languages: ['AR', 'MA', 'HI']
 
-## Single gaussian, averaged over all time frames
+## Single gaussian, averaged over all time frames (from miniClassifier.py)
 
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
+- Tied: 0.466154835441
+- Diagonal: 0.417112083244
+- Full: 0.367693739161
+- Spherical: 0.417470624915
 
 ## Multiple gaussians, all frames used (independently)
 
