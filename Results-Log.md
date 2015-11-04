@@ -34,9 +34,9 @@ All results with Stratified K-Fold (non-randomized), average over 4 folds. 3 Lan
 
 ### 8 gaussians
 
-- Tied:
+- Tied: 0.497260970648
 - Diagonal:
-- Full:
+- **Full**: 0.512089508864
 - Spherical:
 
 ### 16 gaussians
