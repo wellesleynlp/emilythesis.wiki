@@ -1,6 +1,6 @@
 # GMMs + 52 PLPs
 
-All results with Stratified K-Fold (non-randomized), average over 4 folds. Languages: ['AR', 'MA', 'HI']
+All results with Stratified K-Fold (non-randomized), average over 4 folds. 3 Languages: ['AR', 'MA', 'HI']
 
 ## Single gaussian, averaged over all time frames
 
@@ -11,12 +11,12 @@ All results with Stratified K-Fold (non-randomized), average over 4 folds. Langu
 
 ## Multiple gaussians, all frames used (independently)
 
-### 1 gaussian _(This means n_components = 1, correct?)_
+### 1 gaussian
 
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
+- Tied: 0.4717789223
+- Diagonal: 0.424462366
+- *Full*: 0.47309648358
+- Spherical: 0.420459168846
 
 ### 2 gaussians
 
