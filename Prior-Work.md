@@ -17,6 +17,12 @@
 1. Tang and Ghorbani. 2013.
 http://www.cs.unb.ca/~ghorbani/ali/papers/abs-sabrina.pdf. Finds that [DAG] SVM method performs as well as HMM for 3-way classifier (American, Turkish, Chinese). Extracts 4 features including F2-F3 contours.
 
+1. Pederson and Diederich, 2007. ISSPA.
+http://joachimdiederich.com/assets/isspa07.pdf. Use SVMs for 2-way classification of Arabic & Indian accented English. Best results (up to 97% accuracy) occur when holding speech subject content constant. Comparable to parallel study of human perception of these speech samples.
+
+1. Stanford CS229 (ML) Project. 2010.
+http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClassification.pdf. Used CSLU corpus and trained SVM & GMM 3-way classifiers between Cantonese, Hindi and Russian. Informal writing. VERY SIMILAR to what I am doing!
+
 # Accent Detection: Transcribed
 
 ## Data-Driven
