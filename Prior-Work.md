@@ -14,8 +14,6 @@
 
 1. Lopez-Moreno et al, 2014. ICASSP. http://www.mirlab.org/conference_papers/International_Conference/ICASSP%202014/papers/p5374-lopez_moreno.pdf
 
-1. Sangwan and Hansen, 2012. Speech Communication.
-http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Mandarin accented English. Potentially useful if we want to go into analyzing phonological features.
 
 # Accent Detection: Transcribed
 
@@ -27,4 +25,9 @@ http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Man
 
 1. Chen et al, 2013. TASLP. http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6642105&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6642105
 
-1. Sangwan and Hansen. 2012. Speech Communication. http://www.sciencedirect.com/science/article/pii/S0167639311000872
+1. Sangwan and Hansen. 2012. Speech Communication. http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Mandarin accented English. Potentially useful if we want to go into analyzing phonological features.
+
+### Human Perception of Foreign Accents
+
+1. McCullough. 2013. 
+https://linguistics.osu.edu/files/wpl-vol60-4-McCullough_0.pdf. The following features are indicative of accent detection: VOT, vowel quality, f0, and vowel duration.
