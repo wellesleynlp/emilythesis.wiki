@@ -64,7 +64,7 @@ All results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 All results with the single split in `traintestsplit`
 
-Chance = 0.0434783
+Chance = 4.3478%
 
 ### 1 gaussian
 
