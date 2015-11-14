@@ -65,6 +65,8 @@ _from miniClassifier.py_
 
 ## Multiple gaussians // all languages
 
+Chance = 0.0434783
+
 ### 1 gaussian
 
 - Tied: 0.0698482189013
