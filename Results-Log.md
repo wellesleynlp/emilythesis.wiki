@@ -1,9 +1,9 @@
 # GMMs + 52 PLPs
 
-All results with Stratified K-Fold (non-randomized), average over 4 folds. 
-
 ## Single gaussian, averaged over all time frames // 3 _distinct_ languages: [AR, MA, HI]
 _from miniClassifier.py_
+
+All results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
 - **Tied: 0.466154835441**
 - Diagonal: 0.417112083244
@@ -11,6 +11,8 @@ _from miniClassifier.py_
 - Spherical: 0.417470624915
 
 ## Multiple gaussians, all frames used (independently) // 3 _distinct_ languages: [AR, MA, HI]
+
+All results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
 ### 1 gaussian
 
@@ -40,14 +42,9 @@ _from miniClassifier.py_
 - **Full: 0.512089508864** (45 min)
 - Spherical:
 
-### 16 gaussians _[INCOMPLETE]_
-
-- Tied:
-- Diagonal:
-- Full:
-- Spherical:
-
 ## Multiple gaussians // 3 _similar_ languages: [HU, PO, RU]
+
+All results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
 ### 1 gaussian
 
@@ -64,6 +61,8 @@ _from miniClassifier.py_
 - Spherical: 0.402981445459
 
 ## Multiple gaussians // all languages
+
+All results with the single split in `traintestsplit`
 
 Chance = 0.0434783
 
