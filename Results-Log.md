@@ -74,12 +74,12 @@ Chance = 0.0434783
 
 ### 2 gaussians
 
-- Tied:
-- Full:
+- Tied: 0.0672087482988
+- **Full: 0.0781736287677**
 
 ### 4 gaussians
 
-- Tied:
+- Tied: 
 - Full:
 
 ### 8 gaussians
