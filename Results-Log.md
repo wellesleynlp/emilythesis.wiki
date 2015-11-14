@@ -62,3 +62,60 @@ _from miniClassifier.py_
 - Diagonal: 0.308366377375
 - **Full: 0.406198563519**
 - Spherical: 0.402981445459
+
+## Multiple gaussians // all languages
+
+### 1 gaussian
+
+- Tied: 0.0698482189013
+- **Full: 0.0769544478673**
+
+### 2 gaussians
+
+- Tied:
+- Full:
+
+### 4 gaussians
+
+- Tied:
+- Full:
+
+### 8 gaussians
+
+- Tied:
+- Full:
+
+### 16 gaussians
+
+- Tied:
+- Full:
+
+### 32 gaussians
+
+- Tied:
+- Full:
+
+### 64 gaussians
+
+- Tied:
+- Full:
+
+### 128 gaussians
+
+- Tied:
+- Full:
+
+### 256 gaussians
+
+- Tied:
+- Full:
+
+### 512 gaussians
+
+- Tied:
+- Full:
+
+### 1024 gaussians
+
+- Tied:
+- Full:
