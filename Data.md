@@ -12,6 +12,8 @@ Since the text format files are too large, I've also saved them in .npz (numpy c
 
 `numpy.load('AR.npz')`, for example, will return a dictionary mapping the filenames in the `AR` directory to their numpy arrays.
 
+`traintestsplit` contains a fixed split of training and testing data. Let's use this for consistency. x-fold validation is too slow in the experimental stage.
+
 Gender information for each language is in the `gender` directory.
 
 ## Transcriptions
