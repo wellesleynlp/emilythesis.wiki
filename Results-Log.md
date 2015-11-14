@@ -74,7 +74,7 @@ Chance = 4.3478%
 ### 2 gaussians
 
 - Tied: 7.3111%
-- Full:
+- Full: 7.2298%
 
 ### 4 gaussians
 
