@@ -2,7 +2,7 @@
 
 ## Averaged over all time frames // 3 _distinct_ languages: [AR, MA, HI]
 
-_from miniClassifier.py_
+_from `miniClassifier.py`_
 
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
@@ -15,23 +15,18 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 ## All frames used (independently) // 3 _distinct_ languages: [AR, MA, HI]
 
+_from `gmmClassifier.py`_
+
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
-### 1 gaussian
+Number of Gaussians along columns.
 
-| Covariance | Accuracy |
-| ---------- | -------- |
-| Tied | **47.1779%** |
-| Diagonal | 42.4462% |
-| Full | **47.3096%** |
-| Spherical | 42.0459% |
-
-### 2 gaussians
-
-- **Tied: 0.510738157512**
-- Diagonal: 0.458209822726 (~5.5 min)
-- **Full**: 0.502746294982 (~11 min)
-- Spherical: 0.442102586457 (~6 min)
+| Covariance | 1 | 2 |
+| ---------- | - | - |
+| Tied | **47.1779%** | **51.0738**
+| Diagonal | 42.4462% | **45.8210**
+| Full | **47.3096%** | **50.2746**
+| Spherical | 42.0459% | **44.2103**
 
 ### 4 gaussians
 
