@@ -13,110 +13,43 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 | Full | 36.7694% |
 | Spherical | 41.7471% |
 
-## All frames used (independently) // 3 _distinct_ languages: [AR, MA, HI]
+## All frames used (independently) 
 
 _from `gmmClassifier.py`_
 
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
+### 3 _distinct_ languages: [AR, MA, HI]
+
 Number of Gaussians along columns.
 
-| Covariance | 1 | 2 |
-| ---------- | --- | --- |
-| Tied | **47.1779%** | **51.0738** |
-| Diagonal | 42.4462% | **45.8210** |
-| Full | **47.3096%** | **50.2746** |
-| Spherical | 42.0459% | **44.2103** |
+| Covariance | 1 | 2 | 4 | 8 |
+| ---------- | --- | --- | --- | --- |
+| Tied | **47.1779%** | **51.0738** | 49.3236% | 49.7261% |
+| Diagonal | 42.4462% | 45.8210 | ? | ? |
+| Full | **47.3096%** | 50.2746 | **51.2053%** | **51.2090%** |
+| Spherical | 42.0459% | 44.2103 | ? | ? |
 
-### 4 gaussians
+### 3 _similar_ languages: [HU, PO, RU]
 
-- Tied: 0.493235977913 (19 min)
-- Diagonal:
-- **Full: 0.512053182214** (24 min)
-- Spherical:
+| Covariance | 1 | 2 | 
+| ---------- | --- | --- | 
+| Tied | **37.5627%** | **40.1607%** | 
+| Diagonal | 31.9075% | 30.8366% | 
+| Full | **36.7930%** | **40.6198%** | 
+| Spherical | **36.9445%** | **40.2981%** | 
 
-### 8 gaussians
+### All languages
 
-- Tied: 0.497260970648 (31 min)
-- Diagonal:
-- **Full: 0.512089508864** (45 min)
-- Spherical:
+Results with the single split in `traintestsplit`
 
-## Multiple gaussians // 3 _similar_ languages: [HU, PO, RU]
+Chance = ~4.3478%
 
-All results with Stratified K-Fold (non-randomized), average over 4 folds. 
+Number of Gaussians along rows.
 
-### 1 gaussian
-
-- **Tied: 0.375626589855**
-- Diagonal: 0.319074517432
-- Full: 0.367929821936
-- **Spherical**: 0.369444860093
-
-### 2 gaussians 
-
-- Tied: 0.401606688613
-- Diagonal: 0.308366377375
-- **Full: 0.406198563519**
-- Spherical: 0.402981445459
-
-## Multiple gaussians // all languages
-
-All results with the single split in `traintestsplit`
-
-Chance = 4.3478%
-
-### 1 gaussian
-
-- Tied: 6.8237%
-- Full: 6.6613%
-
-### 2 gaussians
-
-- Tied: 7.3111%
-- Full: 7.2298%
-
-### 4 gaussians
-
-- Tied: 7.5548%
-- Full: 8.2859%
-
-### 8 gaussians
-
-- Tied: 7.1487%
-- Full:
-
-### 16 gaussians
-
-- Tied:
-- Full:
-
-### 32 gaussians
-
-- Tied:
-- Full:
-
-### 64 gaussians
-
-- Tied:
-- Full:
-
-### 128 gaussians
-
-- Tied:
-- Full:
-
-### 256 gaussians
-
-- Tied:
-- Full:
-
-### 512 gaussians
-
-- Tied:
-- Full:
-
-### 1024 gaussians
-
-- Tied:
-- Full:
+| Gaussians | Tied | Diagonal | 
+| ---------- | --- | --- | 
+| 1 | 6.8237% | 6.6613% | 
+| 2 | 7.3111% | 7.2298% | 
+| 4 | 7.5548% | 8.2859% | 
+| 8 | 7.1487% | ? | 
