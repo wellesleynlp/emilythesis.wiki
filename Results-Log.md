@@ -8,7 +8,7 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 | Covariance | Accuracy |
 | ------------- | ----------- |
-| **Tied      | 46.6155%** |
+| **Tied**      | **46.6155%** |
 | Diagonal | 41.7112% |
 | Full | 36.7694% |
 | Spherical | 41.7471% |
