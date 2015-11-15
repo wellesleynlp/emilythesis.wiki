@@ -39,3 +39,6 @@ http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClass
 
 1. McCullough. 2013. 
 https://linguistics.osu.edu/files/wpl-vol60-4-McCullough_0.pdf. The following features are indicative of accent detection: VOT, vowel quality, f0, and vowel duration. Accents evaluated: American English, Hindi, Korean, Mandarin.
+
+2. D'Antilio and Tamati. 2011.
+http://www.iub.edu/~psyling/papers/Tamati_FASR_L2L.pdf. (Slides format) Conducted 2 experiments on native and non-native English speakers' perceptions of similarity of foreign accents. Used CSLU FAE corpus!
