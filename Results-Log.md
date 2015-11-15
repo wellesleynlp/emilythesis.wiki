@@ -78,12 +78,12 @@ Chance = 4.3478%
 
 ### 4 gaussians
 
-- Tied: 
-- Full:
+- Tied: 7.5548%
+- Full: 8.2859%
 
 ### 8 gaussians
 
-- Tied:
+- Tied: 7.1487%
 - Full:
 
 ### 16 gaussians
