@@ -22,11 +22,11 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 Number of Gaussians along columns.
 
 | Covariance | 1 | 2 |
-| ---------- | - | - |
-| Tied | **47.1779%** | **51.0738**
-| Diagonal | 42.4462% | **45.8210**
-| Full | **47.3096%** | **50.2746**
-| Spherical | 42.0459% | **44.2103**
+| ---------- | --- | --- |
+| Tied | **47.1779%** | **51.0738** |
+| Diagonal | 42.4462% | **45.8210** |
+| Full | **47.3096%** | **50.2746** |
+| Spherical | 42.0459% | **44.2103** |
 
 ### 4 gaussians
 
