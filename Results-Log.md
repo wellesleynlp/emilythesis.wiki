@@ -1,20 +1,21 @@
 # GMMs + 52 PLPs
 
 ## Single gaussian, averaged over all time frames // 3 _distinct_ languages: [AR, MA, HI]
+
 _from miniClassifier.py_
 
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
 | Covariance | Accuracy |
 | ------------- | ----------- |
-| Tied      | 46.6155% |
+| **Tied      | 46.6155%** |
 | Diagonal | 41.7112% |
 | Full | 36.7694% |
 | Spherical | 41.7471% |
 
 ## Multiple gaussians, all frames used (independently) // 3 _distinct_ languages: [AR, MA, HI]
 
-All results with Stratified K-Fold (non-randomized), average over 4 folds. 
+Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
 ### 1 gaussian
 
