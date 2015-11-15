@@ -43,7 +43,7 @@ Results with the single split in `traintestsplit`
 
 Chance = ~4.3478%
 
-| Gaussians | Tied | Diagonal | 
+| Gaussians | Tied | Full | 
 | ---------- | --- | --- | 
 | 1 | 6.8237% | 6.6613% | 
 | 2 | 7.3111% | 7.2298% | 
