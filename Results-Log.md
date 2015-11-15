@@ -1,10 +1,12 @@
 # GMMs + 52 PLPs
 
-## Averaged over all time frames // 3 _distinct_ languages: [AR, MA, HI]
+## Averaged over all time frames 
 
 _from `miniClassifier.py`_
 
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
+
+### 3 _distinct_ languages: [AR, MA, HI]
 
 | Covariance | Accuracy |
 ------------ |----------|
