@@ -6,7 +6,9 @@ _from miniClassifier.py_
 
 Results with Stratified K-Fold (non-randomized), average over 4 folds. 
 
-| **Tied**      | **46.6155%** |
+| Covariance | Accuracy |
+------------ |----------|
+| Tied | **46.6155%** |
 | Diagonal | 41.7112% |
 | Full | 36.7694% |
 | Spherical | 41.7471% |
@@ -18,16 +20,11 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 ### 1 gaussian
 
 | Covariance | Accuracy |
-| ------------- | ----------- |
-| **Tied**      | **47.1779%** |
-| Diagonal | 41.7112% |
-| Full | 36.7694% |
-| Spherical | 41.7471% |
-
-- **Tied**: 0.4717789223
-- Diagonal: 0.424462366
-- **Full: 0.47309648358**
-- Spherical: 0.420459168846
+| ---------- | -------- |
+| Tied | **47.1779%** |
+| Diagonal | 42.4462% |
+| Full | **47.3096%** |
+| Spherical | 42.0459% |
 
 ### 2 gaussians
 
