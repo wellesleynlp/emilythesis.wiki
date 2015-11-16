@@ -41,7 +41,7 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 Results with the single split in `traintestsplit`
 
-Chance = ~4.3478%
+Chance: ~9.2608% (proportion of BP in test files)
 
 | Gaussians | Tied | Full | 
 | ---------- | --- | --- | 
