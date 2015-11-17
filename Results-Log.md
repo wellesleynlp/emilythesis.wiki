@@ -8,6 +8,8 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 ### 3 _distinct_ languages: [AR, MA, HI]
 
+Chance: ~47.0270% (proportion of HI)
+
 | Covariance | Accuracy |
 ------------ |----------|
 | Tied | 46.6155 |
@@ -23,6 +25,8 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 
 ### 3 _distinct_ languages: [AR, MA, HI]
 
+Chance: ~47.0270% (proportion of HI)
+
 | Gaussians | Tied | Diagonal | Full | Spherical |
 | ---------- | --- | --- | --- | --- |
 | 1 | 47.1779 | 42.4462  | 47.3096 | 42.0459 |
@@ -31,6 +35,8 @@ Results with Stratified K-Fold (non-randomized), average over 4 folds.
 | 8 | 49.7261 | ? | 51.2090 | ? |
 
 ### 3 _similar_ languages: [HU, PO, RU]
+
+Chance: ~42.0732% (proportion of HU)
 
 | Gaussians | Tied | Diagonal | Full |  Spherical |
 | ---------- | --- | --- | --- | --- |
