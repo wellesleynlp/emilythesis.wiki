@@ -61,4 +61,4 @@ Chance: ~9.2608% (proportion of BP in test files)
 | 128 | 8.6109 | 17.5467 |
 | 256 | 8.8546 | 16.5719 | 
 | 512 | 9.9650 | 17.8716 | 
-| 1024 | 10.8042 | ? | 
+| 1024 | 10.8042 | 12.9163 |    # seems to overfit to BP, may need some regularization 
