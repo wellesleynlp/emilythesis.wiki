@@ -1,3 +1,12 @@
+# Spring 2016 Goals
+* Tighten up GMM Classifier
+* Choose and test accents by GROUPS (based on similarity)
+* Build web app
+* Testing?
+* Write up Thesis
+* Submit to conferences
+
+
 # Fall 2015 Semester Overview
 ## Monthly Goals
 * **September**: Probability & Machine Learning
