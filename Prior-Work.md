@@ -41,7 +41,7 @@ http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClass
 
 ## Crowdsourcing Transcriptions
 
-1. Parent & Eskenazi, 2010. Interspeech. http://www.cs.cmu.edu/~gparent/papers/amt-transcript.pdf. Good overview of crowdsourcing for transcriptions on Amazon MTurk. Discusses 2-step approach to obtaining more efficient, higher quality results.
+1. Parent and Eskenazi. 2010. Interspeech. http://www.cs.cmu.edu/~gparent/papers/amt-transcript.pdf. Good overview of crowdsourcing for transcriptions on Amazon MTurk. Discusses 2-step approach to obtaining more efficient, higher quality results.
 
 # Human Perception of Foreign Accents
 
