@@ -31,13 +31,17 @@ http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClass
 
 1. Winebarger et al, 2014. AAAI. http://www.aaai.org/ocs/index.php/AIIDE/AIIDE14/paper/viewFile/9080/9037. French-German, German-French language-learning game using ASR. 
 
-## Linguistically Inspired.
+## Linguistically Inspired
 
 1. Chen et al, 2013. TASLP. http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6642105&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6642105
 
 1. Sangwan and Hansen. 2012. Speech Communication. http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Mandarin accented English. Potentially useful if we want to go into analyzing phonological features.
 
 1. Bartkova and Jouvet. 1999. https://www.internationalphoneticassociation.org/icphs-proceedings/ICPhS1999/papers/p14_1725.pdf. French-accented English.
+
+## Crowdsourcing Transcriptions
+
+1. Parent & Eskenazi, 2011. Interspeech. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.297.7302&rep=rep1&type=pdf. Very general review of papers on crowdsourcing for speech (transcriptions); shows some trends.
 
 # Human Perception of Foreign Accents
 
