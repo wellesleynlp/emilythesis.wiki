@@ -41,7 +41,7 @@ http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClass
 
 ## Crowdsourcing Transcriptions
 
-1. Parent & Eskenazi, 2011. Interspeech. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.297.7302&rep=rep1&type=pdf. Very general review of papers on crowdsourcing for speech (transcriptions); shows some trends.
+1. Parent & Eskenazi, 2010. Interspeech. http://www.cs.cmu.edu/~gparent/papers/amt-transcript.pdf. Good overview of crowdsourcing for transcriptions on Amazon MTurk. Discusses 2-step approach to obtaining more efficient, higher quality results.
 
 # Human Perception of Foreign Accents
 
