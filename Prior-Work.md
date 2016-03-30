@@ -33,7 +33,7 @@ http://cs229.stanford.edu/proj2010/WatanaprakornkulEksombatchaiChien-AccentClass
 
 ## Linguistically Inspired
 
-1. Chen et al, 2013. TASLP. http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=6642105&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D6642105
+1. Chen et al, 2013. TASLP. https://www.researchgate.net/profile/Nancy_Chen6/publication/260661416_Characterizing_Phonetic_Transformations_and_Acoustic_Differences_Across_English_Dialects/links/5564320d08ae8c0cab37033c.pdf
 
 1. Sangwan and Hansen. 2012. Speech Communication. http://www.sciencedirect.com/science/article/pii/S0167639311000872. Analyzes Mandarin accented English. Potentially useful if we want to go into analyzing phonological features.
 
